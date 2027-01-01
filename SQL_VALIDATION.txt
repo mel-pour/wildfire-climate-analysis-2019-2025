@@ -1,0 +1,14 @@
+Actual validation output reported by Milad on December 29, 2026 after Restart Kernel & Run All
+with the local MySQL 8.0.34 database:
+
+burned_area_ha largest absolute difference: 0.0
+detections largest absolute difference: 0.0
+expected_days largest absolute difference: 0.0
+known_days largest absolute difference: 0.0
+uncertain_days largest absolute difference: 0.0
+Matched months: 756
+Daily keys and values matched: 23013
+Management records and values matched: 35
+
+Both language notebooks were subsequently confirmed to run without errors. These
+are reported genuine live-run results, not generated notebook output.

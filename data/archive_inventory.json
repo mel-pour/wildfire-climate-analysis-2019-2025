@@ -1,0 +1,215 @@
+[
+  {
+    "country": "USA",
+    "download_id": "868683",
+    "archive": "DL_FIRE_J1V-C2_868683.zip",
+    "raw_rows": 3745267,
+    "first_detection_date": "2019-01-01",
+    "last_detection_date": "2025-12-31",
+    "dates_with_detections": 2551,
+    "dates_without_detections_in_country": [
+      "2023-07-19",
+      "2023-07-20",
+      "2023-07-21",
+      "2023-07-22",
+      "2023-09-30",
+      "2024-02-04"
+    ],
+    "raw_rows_by_year": {
+      "2019": 451429,
+      "2020": 665078,
+      "2021": 670917,
+      "2022": 546431,
+      "2023": 390873,
+      "2024": 535136,
+      "2025": 485403
+    },
+    "satellites": [
+      "N20"
+    ],
+    "versions": [
+      "2"
+    ],
+    "confidence": [
+      "h",
+      "l",
+      "n"
+    ],
+    "type_values": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "missing_fields": {
+      "latitude": 0,
+      "longitude": 0,
+      "brightness": 0,
+      "scan": 0,
+      "track": 0,
+      "acq_date": 0,
+      "acq_time": 0,
+      "satellite": 0,
+      "instrument": 0,
+      "confidence": 0,
+      "version": 0,
+      "bright_t31": 0,
+      "frp": 0,
+      "daynight": 0,
+      "type": 0
+    },
+    "invalid_coordinates": 0,
+    "invalid_date_rows": 0,
+    "negative_frp_rows": 0,
+    "raw_duplicate_hash_candidates": 0,
+    "filtered_duplicate_rows_or_hash_candidates_removed": 0,
+    "selected_region_rows": 1008713,
+    "selected_primary_detections": 910540,
+    "overlapping_region_assignments": 3,
+    "archive_sha256": "fcd3bb0ab906e1bac9390b48a0dd7c65f9a70e039addb21e499098a13f78eb47"
+  },
+  {
+    "country": "CAN",
+    "download_id": "868684",
+    "archive": "DL_FIRE_J1V-C2_868684.zip",
+    "raw_rows": 4298028,
+    "first_detection_date": "2019-01-01",
+    "last_detection_date": "2025-12-31",
+    "dates_with_detections": 2544,
+    "dates_without_detections_in_country": [
+      "2019-01-09",
+      "2019-02-07",
+      "2020-01-03",
+      "2020-01-13",
+      "2022-12-24",
+      "2022-12-27",
+      "2023-07-19",
+      "2023-07-20",
+      "2023-07-21",
+      "2023-07-22",
+      "2023-09-30",
+      "2024-01-21",
+      "2024-02-04"
+    ],
+    "raw_rows_by_year": {
+      "2019": 193502,
+      "2021": 467782,
+      "2020": 47623,
+      "2022": 176869,
+      "2023": 1681190,
+      "2024": 805914,
+      "2025": 925148
+    },
+    "satellites": [
+      "N20"
+    ],
+    "versions": [
+      "2"
+    ],
+    "confidence": [
+      "h",
+      "l",
+      "n"
+    ],
+    "type_values": [
+      0,
+      2,
+      3
+    ],
+    "missing_fields": {
+      "latitude": 0,
+      "longitude": 0,
+      "brightness": 0,
+      "scan": 0,
+      "track": 0,
+      "acq_date": 0,
+      "acq_time": 0,
+      "satellite": 0,
+      "instrument": 0,
+      "confidence": 0,
+      "version": 0,
+      "bright_t31": 0,
+      "frp": 0,
+      "daynight": 0,
+      "type": 0
+    },
+    "invalid_coordinates": 0,
+    "invalid_date_rows": 0,
+    "negative_frp_rows": 0,
+    "raw_duplicate_hash_candidates": 0,
+    "filtered_duplicate_rows_or_hash_candidates_removed": 0,
+    "selected_region_rows": 2572749,
+    "selected_primary_detections": 2407399,
+    "overlapping_region_assignments": 1,
+    "archive_sha256": "eed1f58d6019b28c1bd3cc46655f4e075fa0fad5c02db34306be0a35d60c8350"
+  },
+  {
+    "country": "AUS",
+    "download_id": "868685",
+    "archive": "DL_FIRE_J1V-C2_868685.zip",
+    "raw_rows": 8112744,
+    "first_detection_date": "2019-01-01",
+    "last_detection_date": "2025-12-31",
+    "dates_with_detections": 2550,
+    "dates_without_detections_in_country": [
+      "2023-07-19",
+      "2023-07-20",
+      "2023-07-21",
+      "2023-07-22",
+      "2023-09-30",
+      "2024-02-04",
+      "2024-02-05"
+    ],
+    "raw_rows_by_year": {
+      "2019": 1554640,
+      "2020": 829833,
+      "2021": 812138,
+      "2022": 826535,
+      "2023": 1782338,
+      "2024": 1059409,
+      "2025": 1247851
+    },
+    "satellites": [
+      "N20"
+    ],
+    "versions": [
+      "2"
+    ],
+    "confidence": [
+      "h",
+      "l",
+      "n"
+    ],
+    "type_values": [
+      0,
+      2,
+      3
+    ],
+    "missing_fields": {
+      "latitude": 0,
+      "longitude": 0,
+      "brightness": 0,
+      "scan": 0,
+      "track": 0,
+      "acq_date": 0,
+      "acq_time": 0,
+      "satellite": 0,
+      "instrument": 0,
+      "confidence": 0,
+      "version": 0,
+      "bright_t31": 0,
+      "frp": 0,
+      "daynight": 0,
+      "type": 0
+    },
+    "invalid_coordinates": 0,
+    "invalid_date_rows": 0,
+    "negative_frp_rows": 0,
+    "raw_duplicate_hash_candidates": 0,
+    "filtered_duplicate_rows_or_hash_candidates_removed": 0,
+    "selected_region_rows": 3019512,
+    "selected_primary_detections": 2675161,
+    "overlapping_region_assignments": 0,
+    "archive_sha256": "cd76a11bc2d7461b58bf419b1cdcd79309ab7ae087331ccf1ed286b8119425d4"
+  }
+]

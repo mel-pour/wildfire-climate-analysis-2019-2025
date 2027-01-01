@@ -1,0 +1,29 @@
+WILDFIRE ANALYSIS 2019–2025 | RESEARCH PROJECT
+-------------------------------------------------
+Extract the entire ZIP into one folder. Do not separate the notebooks from data/ or sql/.
+
+QUICK VIEW (no Python installation):
+• Wildfire_Analysis_Report_EN.html — English code-free reading report.
+• Wildfire_Analysis_Report_FA.html — فارسی؛ گزارش خواندنی بدون کد.
+• regional_comparison_en.html / regional_comparison_fa.html — interactive annual comparison
+• seasonality_interactive.html / seasonality_interactive_fa.html — interactive seasonal heatmaps
+• wildfire_visual_event_gallery.html — satellite imagery and historical event context
+
+FULL PROJECT:
+• wildfire_final_en.ipynb — English final notebook, with code, figures, tables and interpretation.
+• wildfire_final_fa.ipynb — Persian final notebook, same analysis and data.
+• README.md — research questions, key findings, setup and verification.
+• DATA_SOURCES_AND_PROVENANCE.md — data sources and credits.
+• data/ — required source-derived study tables, source notes and preparation scripts.
+• sql/ — MySQL schema and actual queries.
+• Root CSVs — prepared results from the notebooks.
+• regional_comparison.py — optional chart generator; both HTML outputs are already included.
+• presentation_fa.py — display-only Persian text helper.
+• requirements.txt — dependencies for a local notebook environment.
+• SQL_VALIDATION.txt — reported output from the verified live MySQL run.
+
+For viewing the notebook, use Jupyter or PyCharm and review saved results. For a fresh
+execution, follow README.md; MySQL is only required for the database section.
+No login details, personal files, working drafts, Git history, virtual environments
+or raw multi-million-row national satellite archives are bundled. All needed study
+tables are present. This is an independent educational analysis; retain source credits. See PUBLIC_RELEASE_NOTICES.md for data and imagery reuse terms.
